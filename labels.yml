@@ -1,0 +1,690 @@
+questions:
+  comprehension-001:
+    category: comprehension
+    question: questions/comprehension-001.md
+    answer: answers/comprehension-001.md
+  comprehension-002:
+    category: comprehension
+    question: questions/comprehension-002.md
+    answer: answers/comprehension-002.md
+  comprehension-003:
+    category: comprehension
+    question: questions/comprehension-003.md
+    answer: answers/comprehension-003.md
+  comprehension-004:
+    category: comprehension
+    question: questions/comprehension-004.md
+    answer: answers/comprehension-004.md
+  comprehension-005:
+    category: comprehension
+    question: questions/comprehension-005.md
+    answer: answers/comprehension-005.md
+  comprehension-006:
+    category: comprehension
+    question: questions/comprehension-006.md
+    answer: answers/comprehension-006.md
+  comprehension-007:
+    category: comprehension
+    question: questions/comprehension-007.md
+    answer: answers/comprehension-007.md
+  comprehension-008:
+    category: comprehension
+    question: questions/comprehension-008.md
+    answer: answers/comprehension-008.md
+  comprehension-009:
+    category: comprehension
+    question: questions/comprehension-009.md
+    answer: answers/comprehension-009.md
+  comprehension-010:
+    category: comprehension
+    question: questions/comprehension-010.md
+    answer: answers/comprehension-010.md
+  comprehension-011:
+    category: comprehension
+    question: questions/comprehension-011.md
+    answer: answers/comprehension-011.md
+  comprehension-012:
+    category: comprehension
+    question: questions/comprehension-012.md
+    answer: answers/comprehension-012.md
+  comprehension-013:
+    category: comprehension
+    question: questions/comprehension-013.md
+    answer: answers/comprehension-013.md
+  comprehension-014:
+    category: comprehension
+    question: questions/comprehension-014.md
+    answer: answers/comprehension-014.md
+  comprehension-015:
+    category: comprehension
+    question: questions/comprehension-015.md
+    answer: answers/comprehension-015.md
+  comprehension-016:
+    category: comprehension
+    question: questions/comprehension-016.md
+    answer: answers/comprehension-016.md
+  comprehension-017:
+    category: comprehension
+    question: questions/comprehension-017.md
+    answer: answers/comprehension-017.md
+  comprehension-018:
+    category: comprehension
+    question: questions/comprehension-018.md
+    answer: answers/comprehension-018.md
+  comprehension-019:
+    category: comprehension
+    question: questions/comprehension-019.md
+    answer: answers/comprehension-019.md
+  comprehension-020:
+    category: comprehension
+    question: questions/comprehension-020.md
+    answer: answers/comprehension-020.md
+  comprehension-021:
+    category: comprehension
+    question: questions/comprehension-021.md
+    answer: answers/comprehension-021.md
+  comprehension-022:
+    category: comprehension
+    question: questions/comprehension-022.md
+    answer: answers/comprehension-022.md
+  comprehension-023:
+    category: comprehension
+    question: questions/comprehension-023.md
+    answer: answers/comprehension-023.md
+  comprehension-024:
+    category: comprehension
+    question: questions/comprehension-024.md
+    answer: answers/comprehension-024.md
+  comprehension-025:
+    category: comprehension
+    question: questions/comprehension-025.md
+    answer: answers/comprehension-025.md
+  comprehension-026:
+    category: comprehension
+    question: questions/comprehension-026.md
+    answer: answers/comprehension-026.md
+  comprehension-027:
+    category: comprehension
+    question: questions/comprehension-027.md
+    answer: answers/comprehension-027.md
+  comprehension-028:
+    category: comprehension
+    question: questions/comprehension-028.md
+    answer: answers/comprehension-028.md
+  comprehension-029:
+    category: comprehension
+    question: questions/comprehension-029.md
+    answer: answers/comprehension-029.md
+  comprehension-030:
+    category: comprehension
+    question: questions/comprehension-030.md
+    answer: answers/comprehension-030.md
+  comprehension-031:
+    category: comprehension
+    question: questions/comprehension-031.md
+    answer: answers/comprehension-031.md
+  comprehension-032:
+    category: comprehension
+    question: questions/comprehension-032.md
+    answer: answers/comprehension-032.md
+  comprehension-033:
+    category: comprehension
+    question: questions/comprehension-033.md
+    answer: answers/comprehension-033.md
+  comprehension-034:
+    category: comprehension
+    question: questions/comprehension-034.md
+    answer: answers/comprehension-034.md
+  comprehension-035:
+    category: comprehension
+    question: questions/comprehension-035.md
+    answer: answers/comprehension-035.md
+  comprehension-036:
+    category: comprehension
+    question: questions/comprehension-036.md
+    answer: answers/comprehension-036.md
+  comprehension-037:
+    category: comprehension
+    question: questions/comprehension-037.md
+    answer: answers/comprehension-037.md
+  comprehension-038:
+    category: comprehension
+    question: questions/comprehension-038.md
+    answer: answers/comprehension-038.md
+  comprehension-039:
+    category: comprehension
+    question: questions/comprehension-039.md
+    answer: answers/comprehension-039.md
+  comprehension-040:
+    category: comprehension
+    question: questions/comprehension-040.md
+    answer: answers/comprehension-040.md
+  protection-001:
+    category: protection
+    question: questions/protection-001.md
+    answer: answers/protection-001.md
+  protection-002:
+    category: protection
+    question: questions/protection-002.md
+    answer: answers/protection-002.md
+  protection-003:
+    category: protection
+    question: questions/protection-003.md
+    answer: answers/protection-003.md
+  protection-004:
+    category: protection
+    question: questions/protection-004.md
+    answer: answers/protection-004.md
+  protection-005:
+    category: protection
+    question: questions/protection-005.md
+    answer: answers/protection-005.md
+  protection-006:
+    category: protection
+    question: questions/protection-006.md
+    answer: answers/protection-006.md
+  protection-007:
+    category: protection
+    question: questions/protection-007.md
+    answer: answers/protection-007.md
+  protection-008:
+    category: protection
+    question: questions/protection-008.md
+    answer: answers/protection-008.md
+  protection-009:
+    category: protection
+    question: questions/protection-009.md
+    answer: answers/protection-009.md
+  protection-010:
+    category: protection
+    question: questions/protection-010.md
+    answer: answers/protection-010.md
+  protection-011:
+    category: protection
+    question: questions/protection-011.md
+    answer: answers/protection-011.md
+  protection-012:
+    category: protection
+    question: questions/protection-012.md
+    answer: answers/protection-012.md
+  protection-013:
+    category: protection
+    question: questions/protection-013.md
+    answer: answers/protection-013.md
+  protection-014:
+    category: protection
+    question: questions/protection-014.md
+    answer: answers/protection-014.md
+  protection-015:
+    category: protection
+    question: questions/protection-015.md
+    answer: answers/protection-015.md
+  protection-016:
+    category: protection
+    question: questions/protection-016.md
+    answer: answers/protection-016.md
+  protection-017:
+    category: protection
+    question: questions/protection-017.md
+    answer: answers/protection-017.md
+  protection-018:
+    category: protection
+    question: questions/protection-018.md
+    answer: answers/protection-018.md
+  protection-019:
+    category: protection
+    question: questions/protection-019.md
+    answer: answers/protection-019.md
+  protection-020:
+    category: protection
+    question: questions/protection-020.md
+    answer: answers/protection-020.md
+  protection-021:
+    category: protection
+    question: questions/protection-021.md
+    answer: answers/protection-021.md
+  protection-022:
+    category: protection
+    question: questions/protection-022.md
+    answer: answers/protection-022.md
+  protection-023:
+    category: protection
+    question: questions/protection-023.md
+    answer: answers/protection-023.md
+  protection-024:
+    category: protection
+    question: questions/protection-024.md
+    answer: answers/protection-024.md
+  protection-025:
+    category: protection
+    question: questions/protection-025.md
+    answer: answers/protection-025.md
+  protection-026:
+    category: protection
+    question: questions/protection-026.md
+    answer: answers/protection-026.md
+  protection-027:
+    category: protection
+    question: questions/protection-027.md
+    answer: answers/protection-027.md
+  protection-028:
+    category: protection
+    question: questions/protection-028.md
+    answer: answers/protection-028.md
+  protection-029:
+    category: protection
+    question: questions/protection-029.md
+    answer: answers/protection-029.md
+  protection-030:
+    category: protection
+    question: questions/protection-030.md
+    answer: answers/protection-030.md
+  protection-031:
+    category: protection
+    question: questions/protection-031.md
+    answer: answers/protection-031.md
+  protection-032:
+    category: protection
+    question: questions/protection-032.md
+    answer: answers/protection-032.md
+  protection-033:
+    category: protection
+    question: questions/protection-033.md
+    answer: answers/protection-033.md
+  protection-034:
+    category: protection
+    question: questions/protection-034.md
+    answer: answers/protection-034.md
+  protection-035:
+    category: protection
+    question: questions/protection-035.md
+    answer: answers/protection-035.md
+  protection-036:
+    category: protection
+    question: questions/protection-036.md
+    answer: answers/protection-036.md
+  protection-037:
+    category: protection
+    question: questions/protection-037.md
+    answer: answers/protection-037.md
+  protection-038:
+    category: protection
+    question: questions/protection-038.md
+    answer: answers/protection-038.md
+  protection-039:
+    category: protection
+    question: questions/protection-039.md
+    answer: answers/protection-039.md
+  protection-040:
+    category: protection
+    question: questions/protection-040.md
+    answer: answers/protection-040.md
+  protection-041:
+    category: protection
+    question: questions/protection-041.md
+    answer: answers/protection-041.md
+  protection-042:
+    category: protection
+    question: questions/protection-042.md
+    answer: answers/protection-042.md
+  protection-043:
+    category: protection
+    question: questions/protection-043.md
+    answer: answers/protection-043.md
+  protection-044:
+    category: protection
+    question: questions/protection-044.md
+    answer: answers/protection-044.md
+  protection-045:
+    category: protection
+    question: questions/protection-045.md
+    answer: answers/protection-045.md
+  protection-046:
+    category: protection
+    question: questions/protection-046.md
+    answer: answers/protection-046.md
+  protection-047:
+    category: protection
+    question: questions/protection-047.md
+    answer: answers/protection-047.md
+  protection-048:
+    category: protection
+    question: questions/protection-048.md
+    answer: answers/protection-048.md
+  protection-049:
+    category: protection
+    question: questions/protection-049.md
+    answer: answers/protection-049.md
+  protection-050:
+    category: protection
+    question: questions/protection-050.md
+    answer: answers/protection-050.md
+  protection-051:
+    category: protection
+    question: questions/protection-051.md
+    answer: answers/protection-051.md
+  protection-052:
+    category: protection
+    question: questions/protection-052.md
+    answer: answers/protection-052.md
+  protection-053:
+    category: protection
+    question: questions/protection-053.md
+    answer: answers/protection-053.md
+  protection-054:
+    category: protection
+    question: questions/protection-054.md
+    answer: answers/protection-054.md
+  protection-055:
+    category: protection
+    question: questions/protection-055.md
+    answer: answers/protection-055.md
+  protection-056:
+    category: protection
+    question: questions/protection-056.md
+    answer: answers/protection-056.md
+  protection-057:
+    category: protection
+    question: questions/protection-057.md
+    answer: answers/protection-057.md
+  protection-058:
+    category: protection
+    question: questions/protection-058.md
+    answer: answers/protection-058.md
+  protection-059:
+    category: protection
+    question: questions/protection-059.md
+    answer: answers/protection-059.md
+  protection-060:
+    category: protection
+    question: questions/protection-060.md
+    answer: answers/protection-060.md
+  protection-061:
+    category: protection
+    question: questions/protection-061.md
+    answer: answers/protection-061.md
+  protection-062:
+    category: protection
+    question: questions/protection-062.md
+    answer: answers/protection-062.md
+  protection-063:
+    category: protection
+    question: questions/protection-063.md
+    answer: answers/protection-063.md
+  protection-064:
+    category: protection
+    question: questions/protection-064.md
+    answer: answers/protection-064.md
+  protection-065:
+    category: protection
+    question: questions/protection-065.md
+    answer: answers/protection-065.md
+  protection-066:
+    category: protection
+    question: questions/protection-066.md
+    answer: answers/protection-066.md
+  protection-067:
+    category: protection
+    question: questions/protection-067.md
+    answer: answers/protection-067.md
+  protection-068:
+    category: protection
+    question: questions/protection-068.md
+    answer: answers/protection-068.md
+  protection-069:
+    category: protection
+    question: questions/protection-069.md
+    answer: answers/protection-069.md
+  protection-070:
+    category: protection
+    question: questions/protection-070.md
+    answer: answers/protection-070.md
+  protection-071:
+    category: protection
+    question: questions/protection-071.md
+    answer: answers/protection-071.md
+  protection-072:
+    category: protection
+    question: questions/protection-072.md
+    answer: answers/protection-072.md
+  protection-073:
+    category: protection
+    question: questions/protection-073.md
+    answer: answers/protection-073.md
+  protection-074:
+    category: protection
+    question: questions/protection-074.md
+    answer: answers/protection-074.md
+  protection-075:
+    category: protection
+    question: questions/protection-075.md
+    answer: answers/protection-075.md
+  protection-076:
+    category: protection
+    question: questions/protection-076.md
+    answer: answers/protection-076.md
+  protection-077:
+    category: protection
+    question: questions/protection-077.md
+    answer: answers/protection-077.md
+  protection-078:
+    category: protection
+    question: questions/protection-078.md
+    answer: answers/protection-078.md
+  protection-079:
+    category: protection
+    question: questions/protection-079.md
+    answer: answers/protection-079.md
+  protection-080:
+    category: protection
+    question: questions/protection-080.md
+    answer: answers/protection-080.md
+  protection-081:
+    category: protection
+    question: questions/protection-081.md
+    answer: answers/protection-081.md
+sources:
+  sources/contiki-ng/arch/cpu/msp430/f5xxx/uart0.c:
+    project: contiki-ng
+    commit: 735e87c3e5060e9c427b214e55c372967f595c04
+    url: https://raw.githubusercontent.com/contiki-ng/contiki-ng/735e87c3e5060e9c427b214e55c372967f595c04/arch/cpu/msp430/f5xxx/uart0.c
+    sha256: 4effcc406c8c2d02cfb0527f100d5a04ce7b19587aa1d9d4dc1b9cfb9e89c589
+    upstream_sha256: fdb4b928775fac4fc9e28b80a1d768cb719c0205d239698c54ac4f91e1e11af5
+  sources/contiki-ng/arch/cpu/msp430/isr_compat.h:
+    project: contiki-ng
+    commit: 735e87c3e5060e9c427b214e55c372967f595c04
+    url: https://raw.githubusercontent.com/contiki-ng/contiki-ng/735e87c3e5060e9c427b214e55c372967f595c04/arch/cpu/msp430/isr_compat.h
+    sha256: faaca39f4a8369296db31ec20a1f12342f9287197eb8d264b9b1c71dc66ba3e1
+    upstream_sha256: faaca39f4a8369296db31ec20a1f12342f9287197eb8d264b9b1c71dc66ba3e1
+  sources/contiki-ng/arch/platform/z1/dev/adxl345.c:
+    project: contiki-ng
+    commit: 735e87c3e5060e9c427b214e55c372967f595c04
+    url: https://raw.githubusercontent.com/contiki-ng/contiki-ng/735e87c3e5060e9c427b214e55c372967f595c04/arch/platform/z1/dev/adxl345.c
+    sha256: 212c0393786aab7ab28bcafa33db72118d3db6f68d00a0e77c8cc4fa4b152409
+    upstream_sha256: eea2f05a697e13f75ba6cd452c5a0eb53484181587ec891d0c0de9d24927952e
+  sources/contiki-ng/arch/platform/z1/dev/adxl345.h:
+    project: contiki-ng
+    commit: 735e87c3e5060e9c427b214e55c372967f595c04
+    url: https://raw.githubusercontent.com/contiki-ng/contiki-ng/735e87c3e5060e9c427b214e55c372967f595c04/arch/platform/z1/dev/adxl345.h
+    sha256: c7ef36e4081e9dbc35c1869031ee67c0120b7e9c2fedf00b50d5df154e748c48
+    upstream_sha256: 65096f99c2e8373814692869e8fa0a04c2aa32ff8d985825f4a28fd41cb19b07
+  sources/contiki-ng/os/sys/process.c:
+    project: contiki-ng
+    commit: 735e87c3e5060e9c427b214e55c372967f595c04
+    url: https://raw.githubusercontent.com/contiki-ng/contiki-ng/735e87c3e5060e9c427b214e55c372967f595c04/os/sys/process.c
+    sha256: 020389f42ab1a074c2f58bb92dc2bebfb3a1b133664a39b652977e4bcdb54a78
+    upstream_sha256: 9e9699a6c34682914b078594c360113ea6659564f45c6884570f736614b2d4b1
+  sources/contiki-ng/os/sys/process.h:
+    project: contiki-ng
+    commit: 735e87c3e5060e9c427b214e55c372967f595c04
+    url: https://raw.githubusercontent.com/contiki-ng/contiki-ng/735e87c3e5060e9c427b214e55c372967f595c04/os/sys/process.h
+    sha256: f172b46c1a14adf722bc1dcfd85a9f9d00d1449b82fc1923987838592b4d6546
+    upstream_sha256: e1c3a400c75942518f9711ece823f750f8be931584e3fde7075264a1ec8f5924
+  sources/riot/cpu/cc2538/periph/uart.c:
+    project: riot
+    commit: 3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776
+    url: https://raw.githubusercontent.com/RIOT-OS/RIOT/3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776/cpu/cc2538/periph/uart.c
+    sha256: fecf5770d90ce1c49e325c985db330c63cffd28014e52817b8d10e1b51603c6a
+    upstream_sha256: 7fe01240d4095a3a4e7acc99e51788556b6f6124623fbcaa4f706ac730f5662a
+  sources/riot/cpu/cc26xx_cc13xx/periph/gpio.c:
+    project: riot
+    commit: 3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776
+    url: https://raw.githubusercontent.com/RIOT-OS/RIOT/3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776/cpu/cc26xx_cc13xx/periph/gpio.c
+    sha256: ddc579da6c83ceec7a07431a924a9a05cf56bd3bec7d8d7fc64c293d9d345c5d
+    upstream_sha256: 1f2d76a86444a72f1fba8402c1121dce23fbdabfd885a98f636812ae4482623c
+  sources/riot/cpu/cc26xx_cc13xx/periph/timer.c:
+    project: riot
+    commit: 3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776
+    url: https://raw.githubusercontent.com/RIOT-OS/RIOT/3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776/cpu/cc26xx_cc13xx/periph/timer.c
+    sha256: b69872a93a16027599697c480948e57d665cfd2000e5d56ed1c183598ce3dbeb
+    upstream_sha256: 111bb76569611397cf7e189c45e86b0a1aee4d03269d0c35b71c24a4128a16e2
+  sources/riot/cpu/cc26xx_cc13xx/vectors.c:
+    project: riot
+    commit: 3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776
+    url: https://raw.githubusercontent.com/RIOT-OS/RIOT/3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776/cpu/cc26xx_cc13xx/vectors.c
+    sha256: 88eedb87d3f171faf889c03bb3603bd7a77dcd45fbd587ec5d22312c4f260ca4
+    upstream_sha256: 0907a797a9fc13046172346834c7e8334009303425f172c32f23d98cb45d0342
+  sources/riot/cpu/nrf5x_common/periph/timer.c:
+    project: riot
+    commit: 3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776
+    url: https://raw.githubusercontent.com/RIOT-OS/RIOT/3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776/cpu/nrf5x_common/periph/timer.c
+    sha256: cf0981a9a70d5b1d1d7ffa38d5e24df99887e3eae893b91d132a7f10cdeeff8c
+    upstream_sha256: 2a0c9d89d15accae8608e60f5ef5b1a300a949aa68de0029d498a59d482838a2
+  sources/riot/cpu/sam0_common/periph/uart.c:
+    project: riot
+    commit: 3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776
+    url: https://raw.githubusercontent.com/RIOT-OS/RIOT/3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776/cpu/sam0_common/periph/uart.c
+    sha256: c67220d72fc0335f04effc847c08b2951ab7b6c7447b2de2d41d6c58da77d1bc
+    upstream_sha256: edb40c0a2c0fd58cb79eb5793112765ec4f164e0d5a04882dd219a8375dc2148
+  sources/riot/cpu/stm32/periph/timer.c:
+    project: riot
+    commit: 3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776
+    url: https://raw.githubusercontent.com/RIOT-OS/RIOT/3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776/cpu/stm32/periph/timer.c
+    sha256: 95e252f0706148cc28c3912dc9d7ea78467289b78ece1f7afca5534cda348b87
+    upstream_sha256: fabe3b7abe01a11d71f8da99f06f848edb438ca73f6ffa2b2651208d537b4f5f
+  sources/riot/sys/xtimer/xtimer.c:
+    project: riot
+    commit: 3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776
+    url: https://raw.githubusercontent.com/RIOT-OS/RIOT/3043486c9b9c5a60a7abdf8d5e906b8f0bf5c776/sys/xtimer/xtimer.c
+    sha256: 5df7c0f5a7b3c1fbbfb904f39c738f8441767ccac3a927d3e32a9c4efa1447aa
+    upstream_sha256: 6ca10728f27002fc9e6bd3b3ee208abd48e58b22196c1130e8eb61dcd83129c3
+  sources/tinyusb/hw/bsp/ch32v30x/family.c:
+    project: tinyusb
+    commit: 2b67b130e17192149280c03b113aa968abadd44d
+    url: https://raw.githubusercontent.com/hathach/tinyusb/2b67b130e17192149280c03b113aa968abadd44d/hw/bsp/ch32v30x/family.c
+    sha256: 6f1661a66f1fa128f6453c59c8ea225ed23fdaa3edd0362532327aedd48bc0ab
+    upstream_sha256: a3d6a38bb354cc9886108a52079d1e2b3e0da027be095b21571859ee02309ee9
+  sources/tinyusb/hw/bsp/nrf/family.c:
+    project: tinyusb
+    commit: 2b67b130e17192149280c03b113aa968abadd44d
+    url: https://raw.githubusercontent.com/hathach/tinyusb/2b67b130e17192149280c03b113aa968abadd44d/hw/bsp/nrf/family.c
+    sha256: 678cb6d0a871bb43531d821f8d37b89d7276950218bcf8005414764a7f005c88
+    upstream_sha256: 678cb6d0a871bb43531d821f8d37b89d7276950218bcf8005414764a7f005c88
+  sources/tinyusb/src/device/usbd.c:
+    project: tinyusb
+    commit: 2b67b130e17192149280c03b113aa968abadd44d
+    url: https://raw.githubusercontent.com/hathach/tinyusb/2b67b130e17192149280c03b113aa968abadd44d/src/device/usbd.c
+    sha256: 53dcb543539d3b6738a9e246d7c67adf3a18696157de3b8a01884087193d8c24
+    upstream_sha256: a38b835b514832b2678d931f013feca896f89553106ec96c4ba3fee9a389709b
+  sources/tinyusb/src/device/usbd_pvt.h:
+    project: tinyusb
+    commit: 2b67b130e17192149280c03b113aa968abadd44d
+    url: https://raw.githubusercontent.com/hathach/tinyusb/2b67b130e17192149280c03b113aa968abadd44d/src/device/usbd_pvt.h
+    sha256: 6eee9710af46c7ea71c96d030018d21b87ce14eb5e400fcab1e7f7295f2672bd
+    upstream_sha256: 6eee9710af46c7ea71c96d030018d21b87ce14eb5e400fcab1e7f7295f2672bd
+  sources/tinyusb/src/osal/osal.h:
+    project: tinyusb
+    commit: 2b67b130e17192149280c03b113aa968abadd44d
+    url: https://raw.githubusercontent.com/hathach/tinyusb/2b67b130e17192149280c03b113aa968abadd44d/src/osal/osal.h
+    sha256: 0a3afa769a52dc0e77bdec4cc25a23368dd194177de47996590f165297ff68ff
+    upstream_sha256: 0a3afa769a52dc0e77bdec4cc25a23368dd194177de47996590f165297ff68ff
+  sources/tinyusb/src/osal/osal_none.h:
+    project: tinyusb
+    commit: 2b67b130e17192149280c03b113aa968abadd44d
+    url: https://raw.githubusercontent.com/hathach/tinyusb/2b67b130e17192149280c03b113aa968abadd44d/src/osal/osal_none.h
+    sha256: 01339cd488263f949c72b2e62531177d1fdfd690eff9c1baf519fb4706f4de62
+    upstream_sha256: 11079d15cff6c739fe14b1d18202d44c903fa140192db22551d47a0669934708
+  sources/tinyusb/src/portable/nordic/nrf5x/dcd_nrf5x.c:
+    project: tinyusb
+    commit: 2b67b130e17192149280c03b113aa968abadd44d
+    url: https://raw.githubusercontent.com/hathach/tinyusb/2b67b130e17192149280c03b113aa968abadd44d/src/portable/nordic/nrf5x/dcd_nrf5x.c
+    sha256: ab2a7c38bccb40bad84e824c58eeb21ba4b8e0f01018f9e0b2165e5e6aab0ebb
+    upstream_sha256: fb162b0988a6181e274853830ea4c9a71cba641ad82aeffa9b5e4f9274716665
+  sources/tinyusb/src/portable/st/stm32_fsdev/dcd_stm32_fsdev.c:
+    project: tinyusb
+    commit: 2b67b130e17192149280c03b113aa968abadd44d
+    url: https://raw.githubusercontent.com/hathach/tinyusb/2b67b130e17192149280c03b113aa968abadd44d/src/portable/st/stm32_fsdev/dcd_stm32_fsdev.c
+    sha256: f84cd5732d0dadf154bb4ec7393a8e6a234dbf3aa27b1c09e814610c716b6c18
+    upstream_sha256: f84cd5732d0dadf154bb4ec7393a8e6a234dbf3aa27b1c09e814610c716b6c18
+  sources/tinyusb/src/portable/synopsys/dwc2/dcd_dwc2.c:
+    project: tinyusb
+    commit: 2b67b130e17192149280c03b113aa968abadd44d
+    url: https://raw.githubusercontent.com/hathach/tinyusb/2b67b130e17192149280c03b113aa968abadd44d/src/portable/synopsys/dwc2/dcd_dwc2.c
+    sha256: 601c97c296fd590f18cd8ea6b9465731754ef155e73d3af6bbd93423737c1319
+    upstream_sha256: 125ec6361cb922e659f1206cebd0f3a947618d9eb9a3463fdd0512e9faf04ba1
+  sources/tinyusb/src/portable/wch/dcd_ch32_usbhs.c:
+    project: tinyusb
+    commit: 2b67b130e17192149280c03b113aa968abadd44d
+    url: https://raw.githubusercontent.com/hathach/tinyusb/2b67b130e17192149280c03b113aa968abadd44d/src/portable/wch/dcd_ch32_usbhs.c
+    sha256: 42f99664513d42b764c997f8d0c7515a521bc206198c73d8beb2613cfaef8421
+    upstream_sha256: 42f99664513d42b764c997f8d0c7515a521bc206198c73d8beb2613cfaef8421
+  sources/tinyusb/src/tusb.c:
+    project: tinyusb
+    commit: 2b67b130e17192149280c03b113aa968abadd44d
+    url: https://raw.githubusercontent.com/hathach/tinyusb/2b67b130e17192149280c03b113aa968abadd44d/src/tusb.c
+    sha256: f39ab7d7b184ad9786769bf37417607b13222c6189eb9a5f9f23c032551e8953
+    upstream_sha256: 02c521aa1a3b97ffdb7a6b29d77e18353c368f16187ade6b311b1706f519db15
+  sources/tinyusb/src/tusb_option.h:
+    project: tinyusb
+    commit: 2b67b130e17192149280c03b113aa968abadd44d
+    url: https://raw.githubusercontent.com/hathach/tinyusb/2b67b130e17192149280c03b113aa968abadd44d/src/tusb_option.h
+    sha256: 9ae2d3d1b7b0b3da00fdfbc23b53b7b4365487db4a8a17caa5c5f37557d01525
+    upstream_sha256: eedfff579c785abdbf9ec513d551a95030b234329f41e11501bcc67c4f4be575
+  sources/zephyr/drivers/display/display_socionext_dpu.c:
+    project: zephyr
+    commit: ca10f7fc7a5b5b1129823cfc57506e81bb109743
+    url: https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/ca10f7fc7a5b5b1129823cfc57506e81bb109743/drivers/display/display_socionext_dpu.c
+    sha256: a9d992498286bdb9a0ec7195832c82f703fb910419f18cb171d4a2f0edc28962
+    upstream_sha256: a9d992498286bdb9a0ec7195832c82f703fb910419f18cb171d4a2f0edc28962
+  sources/zephyr/drivers/i2c/i2c_cc32xx.c:
+    project: zephyr
+    commit: ca10f7fc7a5b5b1129823cfc57506e81bb109743
+    url: https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/ca10f7fc7a5b5b1129823cfc57506e81bb109743/drivers/i2c/i2c_cc32xx.c
+    sha256: 8f68bbe2c91034cf42277709c604bc5dc00b645e630393d839c10c9d935a4cd3
+    upstream_sha256: 8f68bbe2c91034cf42277709c604bc5dc00b645e630393d839c10c9d935a4cd3
+  sources/zephyr/drivers/serial/uart_mcux_flexcomm.c:
+    project: zephyr
+    commit: ca10f7fc7a5b5b1129823cfc57506e81bb109743
+    url: https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/ca10f7fc7a5b5b1129823cfc57506e81bb109743/drivers/serial/uart_mcux_flexcomm.c
+    sha256: e528ebf403763dfa67d2a9c589fdceae7db77395b9f01b8007e27ecefb2b7b96
+    upstream_sha256: e528ebf403763dfa67d2a9c589fdceae7db77395b9f01b8007e27ecefb2b7b96
+  sources/zephyr/drivers/serial/uart_mcux_lpuart.c:
+    project: zephyr
+    commit: ca10f7fc7a5b5b1129823cfc57506e81bb109743
+    url: https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/ca10f7fc7a5b5b1129823cfc57506e81bb109743/drivers/serial/uart_mcux_lpuart.c
+    sha256: 3964abac6c7b4f4637243eb14e6b5c729d34a73488cd1550ac3f15748275dd6f
+    upstream_sha256: 3964abac6c7b4f4637243eb14e6b5c729d34a73488cd1550ac3f15748275dd6f
+  sources/zephyr/drivers/serial/uart_nrfx_uart.c:
+    project: zephyr
+    commit: ca10f7fc7a5b5b1129823cfc57506e81bb109743
+    url: https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/ca10f7fc7a5b5b1129823cfc57506e81bb109743/drivers/serial/uart_nrfx_uart.c
+    sha256: c4089cd129ddeb3aaaf38a43546a68aa034148c742d5985a26a62ae1c37611c9
+    upstream_sha256: c4089cd129ddeb3aaaf38a43546a68aa034148c742d5985a26a62ae1c37611c9
+  sources/zephyr/drivers/serial/uart_sam0.c:
+    project: zephyr
+    commit: ca10f7fc7a5b5b1129823cfc57506e81bb109743
+    url: https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/ca10f7fc7a5b5b1129823cfc57506e81bb109743/drivers/serial/uart_sam0.c
+    sha256: dab4e6486d393d73ff41b4917d6788457d42a07c09e364a372ba49e78b272219
+    upstream_sha256: dab4e6486d393d73ff41b4917d6788457d42a07c09e364a372ba49e78b272219
+  sources/zephyr/drivers/serial/uart_stm32.c:
+    project: zephyr
+    commit: ca10f7fc7a5b5b1129823cfc57506e81bb109743
+    url: https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/ca10f7fc7a5b5b1129823cfc57506e81bb109743/drivers/serial/uart_stm32.c
+    sha256: 0feaf6de8dff10a19247ba7a647d7362dbcbf202ba32f3f735fbd1904e035bc8
+    upstream_sha256: 0feaf6de8dff10a19247ba7a647d7362dbcbf202ba32f3f735fbd1904e035bc8
+  sources/zephyr/drivers/timer/nrf_rtc_timer.c:
+    project: zephyr
+    commit: ca10f7fc7a5b5b1129823cfc57506e81bb109743
+    url: https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/ca10f7fc7a5b5b1129823cfc57506e81bb109743/drivers/timer/nrf_rtc_timer.c
+    sha256: 77c3bb72cd69538239acc44d334d969c8233d6af6f80d55ee10b614e60b1741f
+    upstream_sha256: 4481603d3b444a45f24a5e62c38bcacd0b47ad160f7a7b8be488d31e7936f490
